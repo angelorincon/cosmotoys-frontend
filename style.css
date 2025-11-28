@@ -1,0 +1,158 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+}
+
+header {
+    border-bottom: solid 1px black; /* Cambié borde completo a solo abajo para que se vea mejor */
+    background-color: #328DE3;
+}
+
+.nav-bar {
+    padding: 10px 20px;
+    /* Quitamos flex-direction: column aquí para evitar conflictos */
+}
+
+.nav-ul {
+    list-style: none;
+    display: flex;          /* ESTO hace que sea horizontal */
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    justify-content: space-evenly; /* Distribuye el espacio entre los items */
+    align-items: center;    /* Centra verticalmente los textos */
+    flex-wrap: wrap;        /* Si la pantalla es muy pequeña, baja los elementos */
+}
+
+.navegacion {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: all 0.3s;   /* Suaviza color y fondo */
+    display: block;         /* Ayuda a que el padding funcione mejor */
+}
+
+.navegacion:hover {
+    color: #0F1E4A;
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* --- CAMBIOS EN LA SECCIÓN INICIO --- */
+
+.inicio {
+    display: flex;
+    flex-direction: column; /* ¡ESTA ES LA CLAVE! Pone los elementos en vertical */
+    justify-content: center;
+    align-items: center;
+    
+    color: whitesmoke;
+    
+    /* Tu fondo oscuro + imagen */
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), /* Oscurecí un poco más a 0.7 para que se lea mejor */
+        url('img/logo-cosmotoys-recortada.png'); 
+        
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain; /* O cover, según decidiste antes */
+    min-height: 600px; 
+    text-align: center;
+    gap: 10px; /* Espacio entre el título y el subtítulo */
+}
+
+/* Estilos para el Título (H1) */
+.inicio h1 {
+    font-size: 4rem;      /* Título bien grande */
+    margin: 0;            /* Quitamos márgenes por defecto para controlar mejor */
+    text-transform: uppercase; /* Opcional: pone todo en mayúsculas */
+    text-shadow: 3px 3px 5px black;
+    line-height: 1;       /* Evita que ocupe mucho espacio vertical extra */
+}
+
+/* Estilos para el Subtítulo (H2) */
+.inicio h2 {
+    font-size: 1.5rem;    /* Subtítulo más pequeño */
+    font-weight: normal;  /* Letra menos gruesa que el título */
+    margin: 0;
+    color: #ddd;          /* Un blanco un poco más apagado */
+    font-style: italic;   /* Opcional: cursiva para estilo */
+}
+
+.categorias {
+    text-align: center; /* Centramos el título de categorías */
+    padding: 20px;
+}
+
+/* --- ESTILOS DEL FOOTER CORREGIDOS --- */
+
+footer {
+    background-color: #328DE3;
+    padding: 30px 10px;        /* Espacio arriba/abajo y lados */
+}
+
+.contenedor-footer {
+    display: flex;
+    flex-direction: column;    /* Apila la caja negra sobre el copyright */
+    align-items: center;       /* CENTRA todo horizontalmente */
+    gap: 20px;                 /* Espacio entre la caja negra y el copyright */
+}
+
+.footer-redes {
+    display: flex;             /* Pone el texto y los iconos en fila */
+    align-items: center;       /* Centra verticalmente el texto con las bolitas */
+    justify-content: space-evenly;
+    gap: 50px;                 /* Separación entre el texto y los iconos */
+    padding: 15px 30px;        /* Relleno interno para que se vea elegante */
+    
+    /* MAGIA PARA EL TAMAÑO: */
+    width: fit-content;        /* La caja se ajusta al tamaño del contenido */
+    max-width: 95%;            /* Evita que se salga en celulares muy pequeños */
+    flex-wrap: wrap;           /* Si es muy pequeño, los iconos bajan */
+    border-radius: 5px;        /* Opcional: bordes un poco redondeados */
+}
+
+.p-redes {
+    margin: 0;                 /* IMPORTANTE: Quita el margen por defecto del párrafo */
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: black;              /* Aseguramos que el texto sea negro */
+}
+
+/* Estilos de los botones (Ya los tenías bien, solo aseguramos detalles) */
+.redes-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;               /* Ajusté un poco el tamaño */
+    height: 45px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.redes-btn i {
+    color: white;
+    font-size: 22px;
+}
+
+.redes-btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.redes-btn:hover i {
+    color: #1A237E; /* Azul al pasar el mouse */
+}
+
+.texto {
+    text-align: center;
+    color: black;
+    font-size: 0.9rem;
+}   
