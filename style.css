@@ -84,9 +84,97 @@ header {
     font-style: italic;   /* Opcional: cursiva para estilo */
 }
 
+/* Estilizo el main */
+
+
+/* Estilizo las tarjetas de categorias */
+
 .categorias {
-    text-align: center; /* Centramos el título de categorías */
-    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 30px;
+    padding: 28px 0;
+}
+
+.h2-categoria{
+    font-size: 25px;
+    border: solid 2px ;
+    border-radius: 10px;
+    width: 99%;
+    height: auto;
+    text-align: center;
+    background-color: #1A62A8;
+    color: white;
+}
+
+/* Contenedor horizontal de las 3 tarjetas */
+.categorias-contenedor {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 35px;
+    gap: 50px;
+    flex-wrap: nowrap; /* Las mantiene SIEMPRE en una sola fila */
+    border: solid black 2px;
+    width: 95%;
+    background-color: #0F1E4A;
+}
+
+/* Tarjeta */
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 5px;
+    border: solid 3px #328DE3;
+    border-radius: 15px;
+    background-color: #fefcf6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* ANIMACIÓN */
+    box-shadow: 0 0 15px rgba(50, 141, 227, 0.4);
+
+    transition:
+    transform 0.3s ease, 
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px rgba(50, 141, 227, 0.8); /* Sombra más brillante al seleccionar */
+    border-color: #1A62A8; /* Borde se ilumina */
+}
+
+/* IMÁGENES MÁS PEQUEÑAS Y EQUILIBRADAS */
+.categoria-img {
+
+    width: 280px;  /* ajusta aquí si quieres más pequeño */
+    height: auto;  /* mantiene proporción */
+    border-radius: 10px; /* opcional pero queda bonito */
+    transition: transform 0.3s ease; 
+}
+
+.tarjeta:hover .categoria-img {
+    transform: scale(1.04);
+}
+
+/* Botón */
+.btn-tarjetas {
+    background-color: #328DE3;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 330px;
+    height: 20px;
+    text-align: center;
+}
+
+.btn-tarjetas:hover {
+    background-color: #1A62A8;
 }
 
 /* --- ESTILOS DEL FOOTER CORREGIDOS --- */
